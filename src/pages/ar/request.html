@@ -1,0 +1,125 @@
+<!--
+title: اطلب مساحة | Spaceful
+description: مكاتب خاصة ومساحات عمل مشتركة وقاعات اجتماعات وتدريب في القاهرة الجديدة، بالساعة أو بتعاقد شهري وسنوي.
+image: coworking-1024x640.webp
+type: website
+nav: 
+sticky: none
+-->
+<section class="sf-container sf-pagehead" id="sec-g063hb4z">
+	<nav class="sf-breadcrumb" aria-label="Breadcrumb"><a href="/">الرئيسية</a><span aria-hidden="true">/</span><span aria-current="page">اطلب مساحة</span></nav>	<h1>اطلب مساحة</h1>
+	<p class="sf-pagehead__intro">قولنا محتاج إيه مرة واحدة، وإحنا نرد عليك بالتوافر والسعر.</p></section>
+<section class="sf-section sf-container sf-request" id="sf-form">
+	<div class="sf-request__grid">
+		<div class="sf-request__main">
+			<div class="sf-form-card">
+				<form class="sf-form" method="post" novalidate data-form >
+										<div class="sf-errors" role="alert" tabindex="-1" data-errors hidden><p>في حاجات محتاجة تتعدل قبل ما نبعت الطلب:</p><ul></ul></div>
+					<fieldset class="sf-fieldset sf-modes">
+						<legend class="sf-flabel">نوع الطلب</legend>
+						<div class="sf-choice">
+							<label class="sf-chipopt"><input type="radio" name="mode" value="booking"  checked><span>حجز لوقت قصير</span></label>
+							<label class="sf-chipopt"><input type="radio" name="mode" value="visit"><span>زيارة لمقر ثابت</span></label>
+						</div>
+					</fieldset>
+					<div class="sf-fields">
+					<h3 class="sf-fields__heading" data-modes="booking" data-type="heading">تفاصيل الحجز</h3><h3 class="sf-fields__heading" data-modes="visit" data-type="heading">تفاصيل الزيارة</h3>							<div class="sf-fld sf-fld--half" data-modes="both" data-type="select" data-key="space">
+								<label class="sf-flabel" for="sf-f-space">نوع المساحة</label>
+								<div class="sf-select"><select id="sf-f-space" name="space" required aria-required="true" aria-describedby="sf-f-space-err"><option value="">اختار المساحة</option><option value="private-office">مكتب خاص</option><option value="coworking">مساحة عمل مشتركة</option><option value="meeting-rooms">قاعة اجتماعات</option><option value="training-rooms">قاعة تدريب</option></select>{{icon chevron sf-select__icon}}</div>								<p class="sf-ferr" id="sf-f-space-err" hidden></p>
+							</div>
+																		<div class="sf-fld sf-fld--half" data-modes="both" data-type="number" data-key="people">
+								<label class="sf-flabel" for="sf-f-people">عدد الأشخاص</label>
+								<input type="number" id="sf-f-people" name="people" required aria-required="true" aria-describedby="sf-f-people-err" placeholder="مثال: 6"   min="1" max="500" inputmode="numeric">								<p class="sf-ferr" id="sf-f-people-err" hidden></p>
+							</div>
+																		<fieldset class="sf-fld sf-fieldset" data-modes="booking" data-type="chips" data-key="duration" data-required>
+								<legend class="sf-flabel">المدة</legend>
+								<div class="sf-choice">
+																			<label class="sf-chipopt"><input type="radio" name="duration" value="hourly"><span>بالساعة</span></label>
+																			<label class="sf-chipopt"><input type="radio" name="duration" value="half_day"><span>نص يوم</span></label>
+																			<label class="sf-chipopt"><input type="radio" name="duration" value="full_day"><span>يوم كامل</span></label>
+																	</div>
+																<p class="sf-ferr" id="sf-f-duration-err" hidden></p>
+							</fieldset>
+																		<fieldset class="sf-fld sf-fieldset" data-modes="visit" data-type="chips" data-key="term" data-required>
+								<legend class="sf-flabel">مدة التعاقد المتوقعة</legend>
+								<div class="sf-choice">
+																			<label class="sf-chipopt"><input type="radio" name="term" value="monthly"><span>شهري</span></label>
+																			<label class="sf-chipopt"><input type="radio" name="term" value="semiannual"><span>نص سنوي</span></label>
+																			<label class="sf-chipopt"><input type="radio" name="term" value="annual"><span>سنوي</span></label>
+																	</div>
+																<p class="sf-ferr" id="sf-f-term-err" hidden></p>
+							</fieldset>
+																		<div class="sf-fld sf-fld--half" data-modes="booking" data-type="date" data-key="date">
+								<label class="sf-flabel" for="sf-f-date">التاريخ</label>
+								<input type="date" id="sf-f-date" name="date" required aria-required="true" aria-describedby="sf-f-date-err" placeholder=""   data-min-today>								<p class="sf-ferr" id="sf-f-date-err" hidden></p>
+							</div>
+																		<div class="sf-fld sf-fld--half" data-modes="booking" data-showif="duration=hourly,half_day" data-type="select" data-key="time">
+								<label class="sf-flabel" for="sf-f-time">الوقت</label>
+								<div class="sf-select"><select id="sf-f-time" name="time" required aria-required="true" aria-describedby="sf-f-time-err"><option value="">من – إلى</option><option value="09-12">٩ ص – ١٢ م</option><option value="12-15">١٢ م – ٣ م</option><option value="15-18">٣ م – ٦ م</option><option value="18-21">٦ م – ٩ م</option></select>{{icon chevron sf-select__icon}}</div>								<p class="sf-ferr" id="sf-f-time-err" hidden></p>
+							</div>
+																		<div class="sf-fld sf-fld--half" data-modes="visit" data-type="date" data-key="visit_date">
+								<label class="sf-flabel" for="sf-f-visit_date">اليوم المفضل للزيارة</label>
+								<input type="date" id="sf-f-visit_date" name="visit_date" required aria-required="true" aria-describedby="sf-f-visit_date-err" placeholder=""   data-min-today>								<p class="sf-ferr" id="sf-f-visit_date-err" hidden></p>
+							</div>
+																		<div class="sf-fld sf-fld--half" data-modes="visit" data-type="select" data-key="visit_time">
+								<label class="sf-flabel" for="sf-f-visit_time">الوقت المفضل</label>
+								<div class="sf-select"><select id="sf-f-visit_time" name="visit_time" required aria-required="true" aria-describedby="sf-f-visit_time-err"><option value="">اختار</option><option value="morning">الصبح</option><option value="afternoon">بعد الضهر</option><option value="evening">بالليل</option></select>{{icon chevron sf-select__icon}}</div>								<p class="sf-ferr" id="sf-f-visit_time-err" hidden></p>
+							</div>
+																		<fieldset class="sf-fld sf-fieldset" data-modes="booking" data-type="multi" data-key="addons">
+								<legend class="sf-flabel">خدمات إضافية <span class="sf-opt">(اختياري)</span></legend>
+								<div class="sf-choice">
+																			<label class="sf-chipopt"><input type="checkbox" name="addons[]" value="locker"><span>خزانة خاصة</span></label>
+																			<label class="sf-chipopt"><input type="checkbox" name="addons[]" value="logo-design"><span>تصميم شعار</span></label>
+																			<label class="sf-chipopt"><input type="checkbox" name="addons[]" value="printing"><span>طباعة وتجهيزات إضافية</span></label>
+																			<label class="sf-chipopt"><input type="checkbox" name="addons[]" value="catering"><span>ضيافة للاجتماعات والورش</span></label>
+																	</div>
+																<p class="sf-ferr" id="sf-f-addons-err" hidden></p>
+							</fieldset>
+											<h3 class="sf-fields__heading" data-modes="both" data-type="heading">بيانات التواصل</h3>							<div class="sf-fld sf-fld--half" data-modes="both" data-type="text" data-key="name">
+								<label class="sf-flabel" for="sf-f-name">الاسم</label>
+								<input type="text" id="sf-f-name" name="name" required aria-required="true" aria-describedby="sf-f-name-err" placeholder="اكتب اسمك" autocomplete="name"  maxlength="200">								<p class="sf-ferr" id="sf-f-name-err" hidden></p>
+							</div>
+																		<div class="sf-fld sf-fld--half" data-modes="both" data-type="tel" data-key="phone">
+								<label class="sf-flabel" for="sf-f-phone">رقم الموبايل</label>
+								<input type="tel" id="sf-f-phone" name="phone" required aria-required="true" aria-describedby="sf-f-phone-help sf-f-phone-err" placeholder="01X XXXX XXXX" autocomplete="tel" dir="ltr" maxlength="200"><p class="sf-help-text" id="sf-f-phone-help">هنستخدمه للرد على طلبك بس.</p>								<p class="sf-ferr" id="sf-f-phone-err" hidden></p>
+							</div>
+																		<fieldset class="sf-fld sf-fieldset" data-modes="both" data-type="chips" data-key="contact" data-required>
+								<legend class="sf-flabel">تحب نتواصل معاك إزاي؟</legend>
+								<div class="sf-choice">
+																			<label class="sf-chipopt"><input type="radio" name="contact" value="whatsapp"  checked><span>واتساب</span></label>
+																			<label class="sf-chipopt"><input type="radio" name="contact" value="call"><span>مكالمة</span></label>
+																			<label class="sf-chipopt"><input type="radio" name="contact" value="email"><span>إيميل</span></label>
+																	</div>
+																<p class="sf-ferr" id="sf-f-contact-err" hidden></p>
+							</fieldset>
+																		<div class="sf-fld" data-modes="both" data-showif="contact=email" data-type="email" data-key="email">
+								<label class="sf-flabel" for="sf-f-email">الإيميل</label>
+								<input type="email" id="sf-f-email" name="email" required aria-required="true" aria-describedby="sf-f-email-err" placeholder="name@example.com" autocomplete="email" dir="ltr" maxlength="200">								<p class="sf-ferr" id="sf-f-email-err" hidden></p>
+							</div>
+																		<div class="sf-fld" data-modes="both" data-type="textarea" data-key="notes">
+								<label class="sf-flabel" for="sf-f-notes">ملاحظات <span class="sf-opt">(اختياري)</span></label>
+								<textarea id="sf-f-notes" name="notes"  aria-describedby="sf-f-notes-err" rows="4" maxlength="2000" placeholder="أي تفاصيل تانية تحب تقولهالنا"></textarea>								<p class="sf-ferr" id="sf-f-notes-err" hidden></p>
+							</div>
+																</div>
+					<div class="sf-privacy">{{icon check}}<p>ده نموذج تجريبي: البيانات مش بتتبعت ولا بتتحفظ. في النسخة الحقيقية هنستخدم بياناتك للرد على طلبك بس. اعرف أكتر في سياسة الخصوصية. <a href="/privacy/">الخصوصية في النسخة التجريبية</a></p></div>
+					<div class="sf-form__actions">
+						<button class="sf-btn sf-btn--primary sf-submit" type="submit" data-submit><span class="sf-spinner" aria-hidden="true"></span><span data-label>ابعت الطلب</span></button>
+						<a class="sf-btn sf-btn--link" href="{{whatsapp}}" target="_blank" rel="noopener" data-wa><span>أو ابعت نفس الطلب على واتساب</span>{{icon whatsapp sf-btn__icon}}</a>
+					</div>
+				</form>
+				<div class="sf-success" data-success tabindex="-1" hidden>
+					<span class="sf-success__icon">{{icon check sf-anim}}</span>
+					<h2>طلبك وصلنا</h2>
+					<p>ده نموذج تجريبي، فالطلب ماتبعتش فعليًا. في النسخة الحقيقية هنتواصل معاك بالطريقة اللي اخترتها خلال مواعيد العمل، عشان نأكدلك التوافر والسعر.</p>
+					<div class="sf-summary" data-summary hidden><h3>ملخص طلبك</h3><dl></dl></div>
+					<div class="sf-actions sf-actions--center">
+						<a class="sf-btn sf-btn--secondary" href="/request/"><span>ابعت طلب تاني</span></a>
+						<a class="sf-btn sf-btn--primary" href="/spaces/"><span>ارجع للمساحات</span>{{icon arrow sf-icon--flip sf-btn__icon}}</a>					</div>
+				</div>
+			</div>
+		</div>
+		<aside class="sf-request__aside">
+			<h2 class="sf-h3">إيه اللي هيحصل بعد ما تبعت؟</h2>
+			<ol class="sf-steps sf-steps--stack"><li class="sf-step sf-card--static" data-reveal style="--i:1"><span class="sf-step__num" aria-hidden="true">1</span><h3>بنراجع طلبك</h3><p>نشوف التوافر حسب المساحة والمدة اللي اخترتها.</p></li><li class="sf-step sf-card--static" data-reveal style="--i:2"><span class="sf-step__num" aria-hidden="true">2</span><h3>نتواصل معاك</h3><p>بالطريقة اللي اخترتها: واتساب، مكالمة أو إيميل.</p></li><li class="sf-step sf-card--static" data-reveal style="--i:3"><span class="sf-step__num" aria-hidden="true">3</span><h3>نأكد التفاصيل</h3><p>التوافر والسعر، أو ميعاد زيارة لو محتاج مقر ثابت.</p></li></ol>			<div class="sf-note-bar"><p>تفضل تكلمنا مباشرة؟ واتساب أو مكالمة خلال مواعيد العمل.</p><a class="sf-btn sf-btn--secondary" href="{{whatsapp}}" target="_blank" rel="noopener"><span>واتساب</span>{{icon whatsapp sf-btn__icon}}</a></div>		</aside>
+	</div>
+</section>

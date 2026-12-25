@@ -1,0 +1,46 @@
+{
+  "ar": {
+    "dir": "rtl",
+    "locale": "ar_EG",
+    "root": "/",
+    "whatsapp": "https://wa.me/20100000000",
+    "whatsappText": "أهلاً، محتاج أعرف التوافر والتكلفة لمساحة في Spaceful.",
+    "requestLabel": "اطلب مساحة",
+    "i18n": {
+      "slideOf": "%1$s من %2$s",
+      "pause": "إيقاف مؤقت",
+      "play": "تشغيل",
+      "required": "الحقل ده مطلوب.",
+      "email": "اكتب إيميل صحيح.",
+      "phone": "الرقم لازم يكون 11 رقم ويبدأ بـ 01.",
+      "sending": "جاري الإرسال…",
+      "send": "ابعت الطلب",
+      "results": "%s مساحات",
+      "waIntro": "أهلاً، عايز أبعت طلب مساحة في Spaceful:",
+      "listSep": "، "
+    }
+  },
+  "en": {
+    "dir": "ltr",
+    "locale": "en_US",
+    "root": "/en/",
+    "whatsapp": "https://wa.me/20100000000",
+    "whatsappText": "Hello, I'd like to check availability and cost for a space at Spaceful.",
+    "requestLabel": "Request a space",
+    "i18n": {
+      "slideOf": "%1$s of %2$s",
+      "pause": "Pause",
+      "play": "Play",
+      "required": "This field is required.",
+      "email": "Enter a valid email.",
+      "phone": "Enter an 11-digit number starting with 01.",
+      "sending": "Sending…",
+      "send": "Send request",
+      "results": "%s spaces",
+      "waIntro": "Hello, I'd like to request a space at Spaceful:",
+      "listSep": ", "
+    }
+  },
+  "carousel": { "autoplay": true, "interval": 6000 },
+  "motion": { "speed": 1, "reveals": true, "parallax": true }
+}

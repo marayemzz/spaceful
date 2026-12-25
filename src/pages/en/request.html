@@ -1,0 +1,125 @@
+<!--
+title: Request a space | Spaceful
+description: Private offices, coworking, meeting and training rooms in New Cairo — hourly or on monthly and annual agreements.
+image: coworking-1024x640.webp
+type: website
+nav: 
+sticky: none
+-->
+<section class="sf-container sf-pagehead" id="sec-g063hb4z">
+	<nav class="sf-breadcrumb" aria-label="Breadcrumb"><a href="/en/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Request a space</span></nav>	<h1>Request a space</h1>
+	<p class="sf-pagehead__intro">Tell us what you need once, and we&#039;ll reply with availability and price.</p></section>
+<section class="sf-section sf-container sf-request" id="sf-form">
+	<div class="sf-request__grid">
+		<div class="sf-request__main">
+			<div class="sf-form-card">
+				<form class="sf-form" method="post" novalidate data-form >
+										<div class="sf-errors" role="alert" tabindex="-1" data-errors hidden><p>Please fix these before sending:</p><ul></ul></div>
+					<fieldset class="sf-fieldset sf-modes">
+						<legend class="sf-flabel">Request type</legend>
+						<div class="sf-choice">
+							<label class="sf-chipopt"><input type="radio" name="mode" value="booking"  checked><span>Short-term booking</span></label>
+							<label class="sf-chipopt"><input type="radio" name="mode" value="visit"><span>Visit for a long-term office</span></label>
+						</div>
+					</fieldset>
+					<div class="sf-fields">
+					<h3 class="sf-fields__heading" data-modes="booking" data-type="heading">Booking details</h3><h3 class="sf-fields__heading" data-modes="visit" data-type="heading">Visit details</h3>							<div class="sf-fld sf-fld--half" data-modes="both" data-type="select" data-key="space">
+								<label class="sf-flabel" for="sf-f-space">Space type</label>
+								<div class="sf-select"><select id="sf-f-space" name="space" required aria-required="true" aria-describedby="sf-f-space-err"><option value="">Choose a space</option><option value="private-office">Private office</option><option value="coworking">Coworking space</option><option value="meeting-rooms">Meeting room</option><option value="training-rooms">Training room</option></select>{{icon chevron sf-select__icon}}</div>								<p class="sf-ferr" id="sf-f-space-err" hidden></p>
+							</div>
+																		<div class="sf-fld sf-fld--half" data-modes="both" data-type="number" data-key="people">
+								<label class="sf-flabel" for="sf-f-people">Number of people</label>
+								<input type="number" id="sf-f-people" name="people" required aria-required="true" aria-describedby="sf-f-people-err" placeholder="e.g. 6"   min="1" max="500" inputmode="numeric">								<p class="sf-ferr" id="sf-f-people-err" hidden></p>
+							</div>
+																		<fieldset class="sf-fld sf-fieldset" data-modes="booking" data-type="chips" data-key="duration" data-required>
+								<legend class="sf-flabel">Duration</legend>
+								<div class="sf-choice">
+																			<label class="sf-chipopt"><input type="radio" name="duration" value="hourly"><span>Hourly</span></label>
+																			<label class="sf-chipopt"><input type="radio" name="duration" value="half_day"><span>Half day</span></label>
+																			<label class="sf-chipopt"><input type="radio" name="duration" value="full_day"><span>Full day</span></label>
+																	</div>
+																<p class="sf-ferr" id="sf-f-duration-err" hidden></p>
+							</fieldset>
+																		<fieldset class="sf-fld sf-fieldset" data-modes="visit" data-type="chips" data-key="term" data-required>
+								<legend class="sf-flabel">Expected agreement</legend>
+								<div class="sf-choice">
+																			<label class="sf-chipopt"><input type="radio" name="term" value="monthly"><span>Monthly</span></label>
+																			<label class="sf-chipopt"><input type="radio" name="term" value="semiannual"><span>6 months</span></label>
+																			<label class="sf-chipopt"><input type="radio" name="term" value="annual"><span>Annual</span></label>
+																	</div>
+																<p class="sf-ferr" id="sf-f-term-err" hidden></p>
+							</fieldset>
+																		<div class="sf-fld sf-fld--half" data-modes="booking" data-type="date" data-key="date">
+								<label class="sf-flabel" for="sf-f-date">Date</label>
+								<input type="date" id="sf-f-date" name="date" required aria-required="true" aria-describedby="sf-f-date-err" placeholder=""   data-min-today>								<p class="sf-ferr" id="sf-f-date-err" hidden></p>
+							</div>
+																		<div class="sf-fld sf-fld--half" data-modes="booking" data-showif="duration=hourly,half_day" data-type="select" data-key="time">
+								<label class="sf-flabel" for="sf-f-time">Time</label>
+								<div class="sf-select"><select id="sf-f-time" name="time" required aria-required="true" aria-describedby="sf-f-time-err"><option value="">From – to</option><option value="09-12">9 am – 12 pm</option><option value="12-15">12 – 3 pm</option><option value="15-18">3 – 6 pm</option><option value="18-21">6 – 9 pm</option></select>{{icon chevron sf-select__icon}}</div>								<p class="sf-ferr" id="sf-f-time-err" hidden></p>
+							</div>
+																		<div class="sf-fld sf-fld--half" data-modes="visit" data-type="date" data-key="visit_date">
+								<label class="sf-flabel" for="sf-f-visit_date">Preferred visit day</label>
+								<input type="date" id="sf-f-visit_date" name="visit_date" required aria-required="true" aria-describedby="sf-f-visit_date-err" placeholder=""   data-min-today>								<p class="sf-ferr" id="sf-f-visit_date-err" hidden></p>
+							</div>
+																		<div class="sf-fld sf-fld--half" data-modes="visit" data-type="select" data-key="visit_time">
+								<label class="sf-flabel" for="sf-f-visit_time">Preferred time</label>
+								<div class="sf-select"><select id="sf-f-visit_time" name="visit_time" required aria-required="true" aria-describedby="sf-f-visit_time-err"><option value="">Choose</option><option value="morning">Morning</option><option value="afternoon">Afternoon</option><option value="evening">Evening</option></select>{{icon chevron sf-select__icon}}</div>								<p class="sf-ferr" id="sf-f-visit_time-err" hidden></p>
+							</div>
+																		<fieldset class="sf-fld sf-fieldset" data-modes="booking" data-type="multi" data-key="addons">
+								<legend class="sf-flabel">Add-ons <span class="sf-opt">(optional)</span></legend>
+								<div class="sf-choice">
+																			<label class="sf-chipopt"><input type="checkbox" name="addons[]" value="locker"><span>Private locker</span></label>
+																			<label class="sf-chipopt"><input type="checkbox" name="addons[]" value="logo-design"><span>Logo design</span></label>
+																			<label class="sf-chipopt"><input type="checkbox" name="addons[]" value="printing"><span>Printing and extra equipment</span></label>
+																			<label class="sf-chipopt"><input type="checkbox" name="addons[]" value="catering"><span>Catering for meetings and workshops</span></label>
+																	</div>
+																<p class="sf-ferr" id="sf-f-addons-err" hidden></p>
+							</fieldset>
+											<h3 class="sf-fields__heading" data-modes="both" data-type="heading">Your details</h3>							<div class="sf-fld sf-fld--half" data-modes="both" data-type="text" data-key="name">
+								<label class="sf-flabel" for="sf-f-name">Name</label>
+								<input type="text" id="sf-f-name" name="name" required aria-required="true" aria-describedby="sf-f-name-err" placeholder="Your name" autocomplete="name"  maxlength="200">								<p class="sf-ferr" id="sf-f-name-err" hidden></p>
+							</div>
+																		<div class="sf-fld sf-fld--half" data-modes="both" data-type="tel" data-key="phone">
+								<label class="sf-flabel" for="sf-f-phone">Mobile number</label>
+								<input type="tel" id="sf-f-phone" name="phone" required aria-required="true" aria-describedby="sf-f-phone-help sf-f-phone-err" placeholder="01X XXXX XXXX" autocomplete="tel" dir="ltr" maxlength="200"><p class="sf-help-text" id="sf-f-phone-help">Used only to reply to your request.</p>								<p class="sf-ferr" id="sf-f-phone-err" hidden></p>
+							</div>
+																		<fieldset class="sf-fld sf-fieldset" data-modes="both" data-type="chips" data-key="contact" data-required>
+								<legend class="sf-flabel">How should we contact you?</legend>
+								<div class="sf-choice">
+																			<label class="sf-chipopt"><input type="radio" name="contact" value="whatsapp"  checked><span>WhatsApp</span></label>
+																			<label class="sf-chipopt"><input type="radio" name="contact" value="call"><span>Phone call</span></label>
+																			<label class="sf-chipopt"><input type="radio" name="contact" value="email"><span>Email</span></label>
+																	</div>
+																<p class="sf-ferr" id="sf-f-contact-err" hidden></p>
+							</fieldset>
+																		<div class="sf-fld" data-modes="both" data-showif="contact=email" data-type="email" data-key="email">
+								<label class="sf-flabel" for="sf-f-email">Email</label>
+								<input type="email" id="sf-f-email" name="email" required aria-required="true" aria-describedby="sf-f-email-err" placeholder="name@example.com" autocomplete="email" dir="ltr" maxlength="200">								<p class="sf-ferr" id="sf-f-email-err" hidden></p>
+							</div>
+																		<div class="sf-fld" data-modes="both" data-type="textarea" data-key="notes">
+								<label class="sf-flabel" for="sf-f-notes">Notes <span class="sf-opt">(optional)</span></label>
+								<textarea id="sf-f-notes" name="notes"  aria-describedby="sf-f-notes-err" rows="4" maxlength="2000" placeholder="Anything else we should know"></textarea>								<p class="sf-ferr" id="sf-f-notes-err" hidden></p>
+							</div>
+																</div>
+					<div class="sf-privacy">{{icon check}}<p>Demo form: your details are not sent or stored. On the live site we&#039;d use them only to reply to your request. See the privacy policy. <a href="/en/privacy/">Privacy in the demo version</a></p></div>
+					<div class="sf-form__actions">
+						<button class="sf-btn sf-btn--primary sf-submit" type="submit" data-submit><span class="sf-spinner" aria-hidden="true"></span><span data-label>Send request</span></button>
+						<a class="sf-btn sf-btn--link" href="{{whatsapp}}" target="_blank" rel="noopener" data-wa><span>Or send the same request on WhatsApp</span>{{icon whatsapp sf-btn__icon}}</a>
+					</div>
+				</form>
+				<div class="sf-success" data-success tabindex="-1" hidden>
+					<span class="sf-success__icon">{{icon check sf-anim}}</span>
+					<h2>We&#039;ve got your request</h2>
+					<p>This is a demo form, so nothing was actually sent. On the live site we&#039;d contact you the way you chose during working hours to confirm availability and price.</p>
+					<div class="sf-summary" data-summary hidden><h3>Your request</h3><dl></dl></div>
+					<div class="sf-actions sf-actions--center">
+						<a class="sf-btn sf-btn--secondary" href="/en/request/"><span>Send another request</span></a>
+						<a class="sf-btn sf-btn--primary" href="/en/spaces/"><span>Back to spaces</span>{{icon arrow sf-icon--flip sf-btn__icon}}</a>					</div>
+				</div>
+			</div>
+		</div>
+		<aside class="sf-request__aside">
+			<h2 class="sf-h3">What happens next?</h2>
+			<ol class="sf-steps sf-steps--stack"><li class="sf-step sf-card--static" data-reveal style="--i:1"><span class="sf-step__num" aria-hidden="true">1</span><h3>We review your request</h3><p>We check availability for the space and duration you chose.</p></li><li class="sf-step sf-card--static" data-reveal style="--i:2"><span class="sf-step__num" aria-hidden="true">2</span><h3>We get in touch</h3><p>The way you chose: WhatsApp, a call or email.</p></li><li class="sf-step sf-card--static" data-reveal style="--i:3"><span class="sf-step__num" aria-hidden="true">3</span><h3>We confirm the details</h3><p>Availability and price, or a visit time if you need a long-term office.</p></li></ol>			<div class="sf-note-bar"><p>Prefer to talk? WhatsApp or call during working hours.</p><a class="sf-btn sf-btn--secondary" href="{{whatsapp}}" target="_blank" rel="noopener"><span>WhatsApp</span>{{icon whatsapp sf-btn__icon}}</a></div>		</aside>
+	</div>
+</section>
