@@ -84,7 +84,8 @@ ul,ol{margin:0;padding:0}
 .sf-topbar__item .sf-icon{width:18px;height:18px}
 .sf-topbar .sf-lang{margin-inline-start:auto}
 .sf-header__bar{display:flex;align-items:center;gap:var(--sp-5);min-height:88px;border-bottom:1px solid var(--c-line)}
-.sf-logo{display:inline-flex;align-items:center;gap:6px;text-decoration:none;color:var(--c-text);flex:none}
+/* Mark on the reading-start side: left of the name in English, right in Arabic (as in the Figma logo). */
+.sf-logo{display:inline-flex;flex-direction:row-reverse;align-items:center;gap:6px;text-decoration:none;color:var(--c-text);flex:none}
 .sf-logo__mark svg,.sf-logo__mark img{width:44px;height:auto}
 .sf-logo__word{display:flex;flex-direction:column;align-items:flex-end}
 [dir="ltr"] .sf-logo__word{align-items:flex-start}
